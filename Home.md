@@ -4,7 +4,7 @@ See the [README](https://github.com/ff-gh/monorepo/blob/master/README.md) for mo
 
 This project was developed and tested using the following:
 * Jenkins docker image (pulled jenkins/jenkins:lts on 3/20/20): https://hub.docker.com/r/jenkins/jenkins
-* Github repo: https://github.com/ff-gh/monorepo
+* Github repo: https://github.com/frnfts/monorepo/wiki
 * ngrok tunnel: https://ngrok.com/
 
 General instructions:
